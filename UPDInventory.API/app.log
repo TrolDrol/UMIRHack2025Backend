@@ -1,0 +1,2122 @@
+nohup: ignoring input
+Using launch settings from /root/UPDInventory/UPDInventory.API/Properties/launchSettings.json...
+Building...
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+          "MigrationId" character varying(150) NOT NULL,
+          "ProductVersion" character varying(32) NOT NULL,
+          CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+      );
+info: Microsoft.EntityFrameworkCore.Migrations[20411]
+      Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+info: Microsoft.EntityFrameworkCore.Migrations[20405]
+      No migrations were applied. The database is already up to date.
+Миграции успешно применены
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://0.0.0.0:5039
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /root/UPDInventory/UPDInventory.API
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__token_0='?', @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o."Id", o."CreatedAt", o."ExpiresAt", o."IsUsed", o."OrganizationId", o."Token", o."UsedAt", o."UsedById", o."UsedByUserId"
+      FROM "OrganizationInvitations" AS o
+      WHERE o."Token" = @__token_0 AND o."OrganizationId" = @__organizationId_1 AND NOT (o."IsUsed") AND o."ExpiresAt" > now()
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__token_0='?', @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o."Id", o."CreatedAt", o."ExpiresAt", o."IsUsed", o."OrganizationId", o."Token", o."UsedAt", o."UsedById", o."UsedByUserId"
+      FROM "OrganizationInvitations" AS o
+      WHERE o."Token" = @__token_0 AND o."OrganizationId" = @__organizationId_1 AND NOT (o."IsUsed") AND o."ExpiresAt" > now()
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__token_0='?'], CommandType='Text', CommandTimeout='30']
+      SELECT o."Id", o."CreatedAt", o."ExpiresAt", o."IsUsed", o."OrganizationId", o."Token", o."UsedAt", o."UsedById", o."UsedByUserId"
+      FROM "OrganizationInvitations" AS o
+      WHERE o."Token" = @__token_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now()
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__invitation_OrganizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.created_at, u.organization_id, u.role, u.user_id
+      FROM user_organizations AS u
+      WHERE u.user_id = @__userId_0 AND u.organization_id = @__invitation_OrganizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "OrganizationInvitations" SET "IsUsed" = @p0, "UsedAt" = @p1, "UsedByUserId" = @p2
+      WHERE "Id" = @p3;
+      INSERT INTO user_organizations (created_at, organization_id, role, user_id)
+      VALUES (@p4, @p5, @p6, @p7)
+      RETURNING id;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__request_Email_0='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.created_at, u.email, u.full_name, u.password_hash
+      FROM users AS u
+      WHERE u.email = @__request_Email_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__user_Id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id AS "OrganizationId", o.name AS "OrganizationName", u.role AS "Role"
+      FROM user_organizations AS u
+      INNER JOIN organizations AS o ON u.organization_id = o.id
+      WHERE u.user_id = @__user_Id_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__documentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d1."Id", d1."Comment", d1."CreatedAt", d1."CreatedByUserId", d1."DestinationWarehouseId", d1."DocumentDate", d1."Number", d1."OrganizationId", d1."SourceWarehouseId", d1."Status", d1."Type", d1."WarehouseId", d0."Id", d0."CreatedAt", d0."DocumentId", d0."ProductId", d0."QuantityActual", d0."QuantityExpected"
+      FROM (
+          SELECT d."Id", d."Comment", d."CreatedAt", d."CreatedByUserId", d."DestinationWarehouseId", d."DocumentDate", d."Number", d."OrganizationId", d."SourceWarehouseId", d."Status", d."Type", d."WarehouseId"
+          FROM "Documents" AS d
+          WHERE d."Id" = @__documentId_0
+          LIMIT 1
+      ) AS d1
+      LEFT JOIN "DocumentItems" AS d0 ON d1."Id" = d0."DocumentId"
+      ORDER BY d1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__documentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d1."Id", d1."Comment", d1."CreatedAt", d1."CreatedByUserId", d1."DestinationWarehouseId", d1."DocumentDate", d1."Number", d1."OrganizationId", d1."SourceWarehouseId", d1."Status", d1."Type", d1."WarehouseId", s."Id", s."CreatedAt", s."DocumentId", s."ProductId", s."QuantityActual", s."QuantityExpected", s.id0, s.barcode, s.created_at, s.description, s."IsActive", s.name, s.organization_id, s."Unit"
+      FROM (
+          SELECT d."Id", d."Comment", d."CreatedAt", d."CreatedByUserId", d."DestinationWarehouseId", d."DocumentDate", d."Number", d."OrganizationId", d."SourceWarehouseId", d."Status", d."Type", d."WarehouseId"
+          FROM "Documents" AS d
+          WHERE d."Id" = @__documentId_0
+          LIMIT 1
+      ) AS d1
+      LEFT JOIN (
+          SELECT d0."Id", d0."CreatedAt", d0."DocumentId", d0."ProductId", d0."QuantityActual", d0."QuantityExpected", p.id AS id0, p.barcode, p.created_at, p.description, p."IsActive", p.name, p.organization_id, p."Unit"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d1."Id" = s."DocumentId"
+      ORDER BY d1."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__barcode_1='?'], CommandType='Text', CommandTimeout='30']
+      SELECT p.id AS "Id", p.name AS "Name", p.barcode AS "Barcode", p.description AS "Description", p.organization_id AS "OrganizationId", p."Unit", p."IsActive", o.id AS "Id", o.name AS "Name"
+      FROM products AS p
+      INNER JOIN organizations AS o ON p.organization_id = o.id
+      WHERE p.organization_id = @__organizationId_0 AND p.barcode = @__barcode_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__documentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."Comment", s."CreatedAt", s."CreatedByUserId", s."DestinationWarehouseId", s."DocumentDate", s."Number", s."OrganizationId", s."SourceWarehouseId", s."Status", s."Type", s."WarehouseId", s.id0, s.address, s.created_at, s.inn, s.name, s.phone, s.id1, s.address0, s.created_at0, s.is_active, s.name0, s.organization_id, s.id2, s.address1, s.created_at1, s.is_active0, s.name1, s.organization_id0, s0."Id", s0."CreatedAt", s0."DocumentId", s0."ProductId", s0."QuantityActual", s0."QuantityExpected", s0.id0, s0.barcode, s0.created_at, s0.description, s0."IsActive", s0.name, s0.organization_id, s0."Unit"
+      FROM (
+          SELECT d."Id", d."Comment", d."CreatedAt", d."CreatedByUserId", d."DestinationWarehouseId", d."DocumentDate", d."Number", d."OrganizationId", d."SourceWarehouseId", d."Status", d."Type", d."WarehouseId", o.id AS id0, o.address, o.created_at, o.inn, o.name, o.phone, w.id AS id1, w.address AS address0, w.created_at AS created_at0, w.is_active, w.name AS name0, w.organization_id, w0.id AS id2, w0.address AS address1, w0.created_at AS created_at1, w0.is_active AS is_active0, w0.name AS name1, w0.organization_id AS organization_id0
+          FROM "Documents" AS d
+          INNER JOIN organizations AS o ON d."OrganizationId" = o.id
+          LEFT JOIN warehouses AS w ON d."SourceWarehouseId" = w.id
+          LEFT JOIN warehouses AS w0 ON d."DestinationWarehouseId" = w0.id
+          WHERE d."Id" = @__documentId_0
+          LIMIT 1
+      ) AS s
+      LEFT JOIN (
+          SELECT d0."Id", d0."CreatedAt", d0."DocumentId", d0."ProductId", d0."QuantityActual", d0."QuantityExpected", p.id AS id0, p.barcode, p.created_at, p.description, p."IsActive", p.name, p.organization_id, p."Unit"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s0 ON s."Id" = s0."DocumentId"
+      ORDER BY s."Id", s.id0, s.id1, s.id2, s0."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?'], CommandType='Text', CommandTimeout='30']
+      UPDATE "Documents" SET "Status" = @p0
+      WHERE "Id" = @p1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__request_Email_0='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.created_at, u.email, u.full_name, u.password_hash
+      FROM users AS u
+      WHERE u.email = @__request_Email_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__user_Id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id AS "OrganizationId", o.name AS "OrganizationName", u.role AS "Role"
+      FROM user_organizations AS u
+      INNER JOIN organizations AS o ON u.organization_id = o.id
+      WHERE u.user_id = @__user_Id_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (26ms) [Parameters=[@__request_Email_0='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.created_at, u.email, u.full_name, u.password_hash
+      FROM users AS u
+      WHERE u.email = @__request_Email_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__user_Id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id AS "OrganizationId", o.name AS "OrganizationName", u.role AS "Role"
+      FROM user_organizations AS u
+      INNER JOIN organizations AS o ON u.organization_id = o.id
+      WHERE u.user_id = @__user_Id_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT u.id, u.email, u.full_name, u.created_at
+      FROM users AS u
+      WHERE u.id = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__organizationId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.organization_id = @__organizationId_Value_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT o.id, o.address, o.created_at, o.inn, o.name, o.phone, u0.id, u0.created_at, u0.organization_id, u0.role, u0.user_id
+      FROM organizations AS o
+      LEFT JOIN user_organizations AS u0 ON o.id = u0.organization_id
+      WHERE EXISTS (
+          SELECT 1
+          FROM user_organizations AS u
+          WHERE o.id = u.organization_id AND u.user_id = @__userId_0)
+      ORDER BY o.id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__warehouseId_0='?' (DbType = Int32), @__organizationId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT w.id, w.address, w.created_at, w.is_active, w.name, w.organization_id
+      FROM warehouses AS w
+      WHERE w.id = @__warehouseId_0 AND w.organization_id = @__organizationId_1
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__organizationId_0='?' (DbType = Int32), @__warehouseId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT d."Id", d."Type"::text, d."Number", d."Status", d."CreatedAt", d."DocumentDate", d."OrganizationId", COALESCE(d."WarehouseId", 0), d."CreatedByUserId", s."Id", s."DocumentId", s."ProductId", s.c, s.c0, s.c1, s.id0, s.name, s.barcode, s.description, s.organization_id, s."Unit", s."IsActive"
+      FROM "Documents" AS d
+      LEFT JOIN (
+          SELECT d0."Id", d0."DocumentId", d0."ProductId", d0."QuantityExpected"::double precision AS c, d0."QuantityActual"::double precision AS c0, TRUE AS c1, p.id AS id0, p.name, p.barcode, p.description, p.organization_id, p."Unit", p."IsActive"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s ON d."Id" = s."DocumentId"
+      WHERE d."OrganizationId" = @__organizationId_0 AND d."WarehouseId" = @__warehouseId_1
+      ORDER BY d."CreatedAt" DESC, d."Id", s."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__documentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."Comment", s."CreatedAt", s."CreatedByUserId", s."DestinationWarehouseId", s."DocumentDate", s."Number", s."OrganizationId", s."SourceWarehouseId", s."Status", s."Type", s."WarehouseId", s.id0, s.address, s.created_at, s.inn, s.name, s.phone, s.id1, s.address0, s.created_at0, s.is_active, s.name0, s.organization_id, s.id2, s.address1, s.created_at1, s.is_active0, s.name1, s.organization_id0, s0."Id", s0."CreatedAt", s0."DocumentId", s0."ProductId", s0."QuantityActual", s0."QuantityExpected", s0.id0, s0.barcode, s0.created_at, s0.description, s0."IsActive", s0.name, s0.organization_id, s0."Unit"
+      FROM (
+          SELECT d."Id", d."Comment", d."CreatedAt", d."CreatedByUserId", d."DestinationWarehouseId", d."DocumentDate", d."Number", d."OrganizationId", d."SourceWarehouseId", d."Status", d."Type", d."WarehouseId", o.id AS id0, o.address, o.created_at, o.inn, o.name, o.phone, w.id AS id1, w.address AS address0, w.created_at AS created_at0, w.is_active, w.name AS name0, w.organization_id, w0.id AS id2, w0.address AS address1, w0.created_at AS created_at1, w0.is_active AS is_active0, w0.name AS name1, w0.organization_id AS organization_id0
+          FROM "Documents" AS d
+          INNER JOIN organizations AS o ON d."OrganizationId" = o.id
+          LEFT JOIN warehouses AS w ON d."SourceWarehouseId" = w.id
+          LEFT JOIN warehouses AS w0 ON d."DestinationWarehouseId" = w0.id
+          WHERE d."Id" = @__documentId_0
+          LIMIT 1
+      ) AS s
+      LEFT JOIN (
+          SELECT d0."Id", d0."CreatedAt", d0."DocumentId", d0."ProductId", d0."QuantityActual", d0."QuantityExpected", p.id AS id0, p.barcode, p.created_at, p.description, p."IsActive", p.name, p.organization_id, p."Unit"
+          FROM "DocumentItems" AS d0
+          INNER JOIN products AS p ON d0."ProductId" = p.id
+      ) AS s0 ON s."Id" = s0."DocumentId"
+      ORDER BY s."Id", s.id0, s.id1, s.id2, s0."Id"
+fail: Microsoft.EntityFrameworkCore.Query[10100]
+      An exception occurred while iterating over the results of a query for context type 'UPDInventory.Core.Data.AppDbContext'.
+      System.InvalidOperationException: Cannot convert string value 'waybill' from the database to any value in the mapped 'DocumentType' enum.
+         at Microsoft.EntityFrameworkCore.Storage.ValueConversion.Internal.StringEnumConverter`3.ConvertToEnum(String value)
+         at lambda_method1011(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+      System.InvalidOperationException: Cannot convert string value 'waybill' from the database to any value in the mapped 'DocumentType' enum.
+         at Microsoft.EntityFrameworkCore.Storage.ValueConversion.Internal.StringEnumConverter`3.ConvertToEnum(String value)
+         at lambda_method1011(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+fail: UPDInventory.API.Middleware.ExceptionHandlingMiddleware[0]
+      Необработанное исключение: Cannot convert string value 'waybill' from the database to any value in the mapped 'DocumentType' enum.
+      System.InvalidOperationException: Cannot convert string value 'waybill' from the database to any value in the mapped 'DocumentType' enum.
+         at Microsoft.EntityFrameworkCore.Storage.ValueConversion.Internal.StringEnumConverter`3.ConvertToEnum(String value)
+         at lambda_method1011(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+         at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+         at UPDInventory.API.Controllers.DocumentsController.UpdateDocumentStatus(Int32 documentId, String status) in /root/UPDInventory/UPDInventory.API/Controllers/DocumentsController.cs:line 548
+         at lambda_method928(Closure, Object)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+         at UPDInventory.API.Middleware.OrganizationAccessMiddleware.InvokeAsync(HttpContext context, IOrganizationService organizationService) in /root/UPDInventory/UPDInventory.API/Middleware/OrganizationAccessMiddleware.cs:line 55
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+         at UPDInventory.API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in /root/UPDInventory/UPDInventory.API/Middleware/ExceptionHandlingMiddleware.cs:line 28
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
